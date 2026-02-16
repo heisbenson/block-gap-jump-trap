@@ -1,14 +1,17 @@
-# Compiler files
-cache/
-out/
-
-# Ignores development broadcast logs
-!/broadcast
-/broadcast/*/31337/
-/broadcast/**/dry-run/
-
-# Docs
-docs/
-
-# Dotenv file
+# Environment
 .env
+
+# VSCode local settings
+.vscode/
+
+# Foundry build
+out/
+cache/
+lib/
+
+# Node and editor
+node_modules/
+.DS_Store
+
+# Logs
+*.log
